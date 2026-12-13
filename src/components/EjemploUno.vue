@@ -14,6 +14,7 @@ const { continens } = useP5((p: p5) => {
     positionX = 400
     
     p.createCanvas(800, 600)
+    
   }
 
   p.draw = () => {
